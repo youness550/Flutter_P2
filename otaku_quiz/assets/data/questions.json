@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "type": "text",
+    "question": "What is the color of the sky on a clear day?",
+    "choices": ["Blue", "Green", "Red", "Yellow"],
+    "correct_index": 0,
+    "difficulty": "easy"
+  },
+  {
+    "id": "2",
+    "type": "text",
+    "question": "How many continents are there?",
+    "choices": ["5", "6", "7", "8"],
+    "correct_index": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": "3",
+    "type": "text",
+    "question": "What is 2 + 2?",
+    "choices": ["3", "4", "5", "6"],
+    "correct_index": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": "4",
+    "type": "text",
+    "question": "Which planet is known as the Red Planet?",
+    "choices": ["Venus", "Mars", "Jupiter", "Saturn"],
+    "correct_index": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": "5",
+    "type": "text",
+    "question": "What is the largest ocean on Earth?",
+    "choices": ["Atlantic", "Indian", "Arctic", "Pacific"],
+    "correct_index": 3,
+    "difficulty": "easy"
+  },
+  {
+    "id": "6",
+    "type": "text",
+    "question": "Who wrote 'Romeo and Juliet'?",
+    "choices": ["Shakespeare", "Dickens", "Hemingway", "Twain"],
+    "correct_index": 0,
+    "difficulty": "medium"
+  },
+  {
+    "id": "7",
+    "type": "text",
+    "question": "What is the capital of France?",
+    "choices": ["London", "Berlin", "Paris", "Madrid"],
+    "correct_index": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": "8",
+    "type": "text",
+    "question": "What is the square root of 16?",
+    "choices": ["2", "3", "4", "5"],
+    "correct_index": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": "9",
+    "type": "text",
+    "question": "Which element has the chemical symbol 'O'?",
+    "choices": ["Gold", "Oxygen", "Silver", "Iron"],
+    "correct_index": 1,
+    "difficulty": "easy"
+  },
+  {
+    "id": "10",
+    "type": "text",
+    "question": "What year did World War II end?",
+    "choices": ["1944", "1945", "1946", "1947"],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "11",
+    "type": "text",
+    "question": "What is the longest river in the world?",
+    "choices": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+    "correct_index": 1,
+    "difficulty": "medium"
+  },
+  {
+    "id": "12",
+    "type": "text",
+    "question": "Who painted the Mona Lisa?",
+    "choices": ["Van Gogh", "Picasso", "Da Vinci", "Monet"],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "13",
+    "type": "text",
+    "question": "What is the capital of Japan?",
+    "choices": ["Seoul", "Beijing", "Tokyo", "Bangkok"],
+    "correct_index": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": "14",
+    "type": "text",
+    "question": "What is 15 divided by 3?",
+    "choices": ["3", "4", "5", "6"],
+    "correct_index": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": "15",
+    "type": "text",
+    "question": "Which gas do plants absorb from the atmosphere?",
+    "choices": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+    "correct_index": 2,
+    "difficulty": "medium"
+  },
+  {
+    "id": "16",
+    "type": "text",
+    "question": "What is the currency of the United Kingdom?",
+    "choices": ["Euro", "Dollar", "Pound", "Yen"],
+    "correct_index": 2,
+    "difficulty": "easy"
+  },
+  {
+    "id": "17",
+    "type": "text",
+    "question": "Who discovered penicillin?",
+    "choices": ["Fleming", "Pasteur", "Darwin", "Einstein"],
+    "correct_index": 0,
+    "difficulty": "hard"
+  },
+  {
+    "id": "18",
+    "type": "text",
+    "question": "What is the smallest country in the world?",
+    "choices": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+    "correct_index": 1,
+    "difficulty": "hard"
+  },
+  {
+    "id": "19",
+    "type": "text",
+    "question": "What is the speed of light?",
+    "choices": ["300,000 km/s", "150,000 km/s", "450,000 km/s", "600,000 km/s"],
+    "correct_index": 0,
+    "difficulty": "hard"
+  },
+  {
+    "id": "20",
+    "type": "text",
+    "question": "Who wrote '1984'?",
+    "choices": ["Orwell", "Huxley", "Bradbury", "Atwood"],
+    "correct_index": 0,
+    "difficulty": "medium"
+  }
+]
